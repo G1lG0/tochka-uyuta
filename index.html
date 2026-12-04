@@ -371,10 +371,30 @@ img[data-fullscreen="true"]:focus-visible {
 
 .hero .hero-logo-container img { width: 100%; display: block; border-radius: 8px; }
 
-.hero h1 { font-size: 56px; font-weight: 300; letter-spacing: 2px; margin-bottom: 16px; position: relative; z-index: 2; }
+.hero h1 { font-size: 56px; font-weight: 300; letter-spacing: 2px; margin-bottom: 12px; position: relative; z-index: 2; }
 .hero h1 span { font-weight: 700; color: var(--primary); }
 
-.hero .subtitle { font-size: 22px; color: #666; margin-bottom: 24px; position: relative; z-index: 2; }
+.hero .subtitle { font-size: 22px; color: #666; margin-bottom: 20px; position: relative; z-index: 2; }
+
+/* НОВЫЙ БЛОК С ТЕЛЕФОНОМ */
+.hero .hero-phone {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--primary);
+    text-decoration: none;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: var(--transition);
+}
+
+.hero .hero-phone:hover {
+    color: var(--gold);
+    transform: scale(1.02);
+}
 
 .hero .features { display: flex; gap: 20px; margin-bottom: 40px; flex-wrap: wrap; justify-content: center; position: relative; z-index: 2; }
 .hero .features .feature-item {
@@ -759,6 +779,7 @@ img[data-fullscreen="true"]:focus-visible {
     .hero { padding: 40px 20px; }
     .hero h1 { font-size: 36px; }
     .hero .subtitle { font-size: 18px; }
+    .hero .hero-phone { font-size: 22px; margin-bottom: 24px; }
     .hero .features { gap: 12px; }
     .hero .features .feature-item { padding: 8px 16px; font-size: 13px; }
     .gallery { grid-template-columns: 1fr; }
@@ -881,6 +902,9 @@ img[data-fullscreen="true"]:focus-visible {
 
             <h1 id="main-title">Точка <span>уюта</span></h1>
             <p class="subtitle">Уютные 2-комнатные квартиры посуточно в Свирске</p>
+            
+            <!-- НОВЫЙ БЛОК: ТЕЛЕФОН ПОД ЗАГОЛОВКОМ -->
+            <a href="tel:+79248243183" class="hero-phone">📞 +7 924 824-31-83</a>
 
             <div class="features">
                 <span class="feature-item"><span class="icon" aria-hidden="true">⚡</span> Быстрое заселение</span>
@@ -1074,9 +1098,10 @@ img[data-fullscreen="true"]:focus-visible {
             </div>
         </div>
 
+        <!-- Точная карта Лермонтова 8 (с меткой) -->
         <div class="map-container">
             <iframe
-                src="https://yandex.ru/map-widget/v1/?text=Свирск%2C%20ул.%20Лермонтова%2C%208&z=15"
+                src="https://yandex.ru/map-widget/v1/?ll=103.344445%2C53.071528&z=17&pt=103.344445%2C53.071528%2Cpm2rdm"
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
                 allowfullscreen
@@ -1122,9 +1147,10 @@ img[data-fullscreen="true"]:focus-visible {
             </div>
         </div>
 
+        <!-- Точная карта Тимирязева 1 (с меткой) -->
         <div class="map-container">
             <iframe
-                src="https://yandex.ru/map-widget/v1/?text=Свирск%2C%20ул.%20Тимирязева%2C%201&z=15"
+                src="https://yandex.ru/map-widget/v1/?ll=103.344445%2C53.069110&z=17&pt=103.344445%2C53.069110%2Cpm2rdm"
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
                 allowfullscreen
